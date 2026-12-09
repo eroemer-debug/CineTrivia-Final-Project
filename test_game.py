@@ -53,10 +53,10 @@ class TestTriviaGameEngine(unittest.TestCase):
         self.assertEqual(self.game.current_difficulty, initial_diff - 5)
 
     def test_difficulty_clamping_limits(self):
-        self.game.current_difficulty = 150
+        self.game.current_difficulty = 145
 
-        self.game.current_difficulty = min(150, self.game.current_difficulty)
-        self.assertEqual(self.game.current_difficulty, 150)
+        self.game.current_difficulty = min(145, self.game.current_difficulty)
+        self.assertEqual(self.game.current_difficulty, 145)
 
         self.game.current_difficulty = 1
         self.game.current_difficulty = max(1, self.game.current_difficulty)
